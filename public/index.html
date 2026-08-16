@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div class="brand">
+                <div class="logo">S</div>
+
+                <div>
+                    <h1>StudyMate AI</h1>
+                    <p>Asisten belajar berbasis Gemini AI</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span></span>
+                Online
+            </div>
+        </header>
+
+        <main class="chat-container" id="chatContainer">
+
+            <div class="message ai-message">
+                <div class="avatar">S</div>
+
+                <div class="bubble">
+                    <div class="sender">StudyMate AI</div>
+
+                    <div class="message-content">
+                        Halo! 👋 Saya <strong>StudyMate AI</strong>, asisten belajar berbasis Gemini AI.
+                        <br><br>
+                        Saya bisa membantu kamu memahami materi kuliah,
+                        menjelaskan konsep yang sulit, memberikan analogi,
+                        dan membantu dengan contoh pemrograman.
+                        <br><br>
+                        Coba tanyakan:
+                        <br>
+                        <em>"Apa itu API Gateway?"</em>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <div class="input-area">
+
+            <textarea
+                id="messageInput"
+                placeholder="Tanyakan sesuatu tentang materi kuliah..."
+                rows="1"
+            ></textarea>
+
+            <button id="sendButton">
+                Kirim
+            </button>
+
+        </div>
+
+        <footer>
+            StudyMate AI • Powered by Gemini
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
